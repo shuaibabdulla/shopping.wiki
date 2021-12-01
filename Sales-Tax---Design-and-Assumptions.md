@@ -16,3 +16,4 @@ Any new input request needs to be added to the resources section as a new file i
 Sequence Diagram
 
 Please find the image attached containing the sequence diagram.
+https://github.com/shuaibabdulla/shopping/blob/master/ShoppingCartApplication_listen.jpg
